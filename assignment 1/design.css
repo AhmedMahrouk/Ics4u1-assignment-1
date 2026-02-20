@@ -13,9 +13,16 @@ header {
     color: white;
     padding: 20px;
     width: 100%;
-    text-align: center;
+    text-align: left;
     position: absolute;
     top: 0;
+}
+a {
+    text-decoration: none;
+    color: white;         
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
 }
 
 button {
